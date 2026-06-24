@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "dimensions": [
+    {
+      "id": "install_labor",
+      "name": "Installation / Labor Cost Savings",
+      "description": "Reduction in labor hours and installation complexity vs. baseline approach",
+      "default_weight": 3,
+      "scoring_rubric": {
+        "1-2": "Negligible savings; process largely manual, no measurable reduction in labor",
+        "3-4": "Minor savings (<10% labor reduction); some steps simplified but full manual process remains",
+        "5-6": "Moderate savings (10-30% labor reduction); meaningful simplification, partial automation",
+        "7-8": "Significant savings (30-60% labor reduction); repeatable process with clear efficiency gains",
+        "9-10": "Major savings (>60% labor reduction); near-full automation or elimination of labor-intensive steps"
+      }
+    },
+    {
+      "id": "uptime_yield",
+      "name": "Equipment Uptime / Yield Protection",
+      "description": "Reduction in unplanned downtime events and protection of wafer yield",
+      "default_weight": 4,
+      "scoring_rubric": {
+        "1-2": "No measurable impact on uptime or yield",
+        "3-4": "Minor improvement; reduces frequency of minor disruptions but major events unaffected",
+        "5-6": "Moderate improvement; meaningfully reduces downtime hours per quarter",
+        "7-8": "Significant improvement; prevents or contains major failure modes",
+        "9-10": "Critical protection; prevents catastrophic yield loss or extended fab-wide downtime events"
+      }
+    },
+    {
+      "id": "safety_risk",
+      "name": "Safety Risk Reduction",
+      "description": "Reduction in exposure to chemical, mechanical, or electrical hazards for technicians",
+      "default_weight": 2,
+      "scoring_rubric": {
+        "1-2": "No safety improvement; same exposure profile as existing process",
+        "3-4": "Minor improvement; reduces exposure frequency but hazard magnitude unchanged",
+        "5-6": "Moderate improvement; eliminates one class of hazard or meaningfully reduces exposure time",
+        "7-8": "Significant improvement; eliminates or substantially mitigates a recognized serious hazard",
+        "9-10": "Critical improvement; prevents life-safety incidents or eliminates a process-required chemical exposure"
+      }
+    },
+    {
+      "id": "maintenance_cost",
+      "name": "Maintenance Cost Reduction",
+      "description": "Reduction in PM labor, spare parts consumption, or unplanned repair costs",
+      "default_weight": 2,
+      "scoring_rubric": {
+        "1-2": "No maintenance cost impact",
+        "3-4": "Minor reduction; marginal savings on consumables or labor",
+        "5-6": "Moderate reduction; measurable decrease in PM frequency or parts consumption",
+        "7-8": "Significant reduction; extends MTBF meaningfully, reduces unplanned repair events",
+        "9-10": "Major reduction; near-elimination of a cost category (e.g., pump replacement, CHEM kit swap frequency)"
+      }
+    },
+    {
+      "id": "vendor_scope",
+      "name": "Reduce Vendor Scope",
+      "description": "Degree to which the project displaces external vendor work by enabling repeatable in-house execution, reducing PO spend and scheduling dependency",
+      "default_weight": 2,
+      "scoring_rubric": {
+        "1-2": "No vendor work displaced; all installation/service still performed by vendor",
+        "3-4": "Minor reduction; one or two tasks moved in-house but majority remains vendor-performed",
+        "5-6": "Moderate reduction; meaningful portion of vendor scope transferred in-house, reducing PO value or schedule dependency",
+        "7-8": "Significant reduction; most vendor tasks eliminated or internalized; vendor involvement limited to commissioning/sign-off",
+        "9-10": "Major reduction; vendor scope near-eliminated for this project type; fully self-sufficient in-house execution"
+      }
+    },
+    {
+      "id": "install_speed",
+      "name": "Faster Installation Times",
+      "description": "Improvement in wall-clock time to complete an installation event. Distinct from labor cost: a job can be faster without being cheaper (e.g., parallel crews) and vice versa",
+      "default_weight": 3,
+      "scoring_rubric": {
+        "1-2": "No measurable improvement in installation timeline vs. baseline",
+        "3-4": "Minor reduction (<10% faster); some steps parallelized or simplified",
+        "5-6": "Moderate reduction (10-30% faster); clear timeline improvement per installation event",
+        "7-8": "Significant reduction (30-60% faster); compressed window reduces downtime risk and scheduling pressure",
+        "9-10": "Major reduction (>60% faster); near-same-day or single-shift installation vs. multi-day baseline"
+      }
+    }
+  ]
+}
